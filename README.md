@@ -26,4 +26,4 @@ A route management and ticket booking application built with JSP, Servlets, JDBC
 Contributed to a team project using C++ and Qt to display real-time messages across 31 remote terminals. Worked on terminal and subaddress selection, message display and automated logging.
 
 ## Virtual internship
-**IBM SkillsBuild · Front End Development Intern (Virtual) · June–August 2024** — Completed virtual modules and multiple-choice assessments.
+**IBM SkillsBuild · Front End Development Intern (Virtual) · June–August 2024** — Completed virtual modules.
